@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prospero-Menu - Download the Community Expandable PS5 Homebrew Overlay</title>
+  <meta name="description" content="Prospero-Menu is a community expandable overlay system for homebrewed PS5. Follow this simple Windows guide to visit the official GitHub link and download the application.">
+  <meta name="keywords" content="Prospero-Menu, PS5 homebrew overlay, community expandable overlay, PS5 menu, homebrew PS5, Windows download, GitHub Prospero-Menu">
+  <meta name="author" content="Prospero-Menu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://github.com/IVI4ZLI31/Prospero-Menu">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Prospero-Menu - Download the Community Expandable PS5 Homebrew Overlay">
+  <meta property="og:description" content="Prospero-Menu is a community expandable overlay system for homebrewed PS5. Visit the official GitHub link to download the application for Windows.">
+  <meta property="og:url" content="https://github.com/IVI4ZLI31/Prospero-Menu">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Prospero-Menu - Download the Community Expandable PS5 Homebrew Overlay">
+  <meta name="twitter:description" content="Prospero-Menu is a community expandable overlay system for homebrewed PS5. Visit the official GitHub link to download the application for Windows.">
+  <meta name="theme-color" content="#7c3aed">
+  <style>
+    :root {
+      --background: #f4f7fb;
+      --surface: #ffffff;
+      --text: #182230;
+      --muted: #526071;
+      --border: #e3e9f2;
+      --accent: #7c3aed;
+      --accent-dark: #5b21b6;
+      --shadow: 0 18px 45px rgba(24, 34, 48, 0.10);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background:
+        radial-gradient(circle at top left, rgba(124, 58, 237, 0.08), transparent 32rem),
+        radial-gradient(circle at top right, rgba(6, 182, 212, 0.08), transparent 30rem),
+        var(--background);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 34px 20px 56px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 42px 32px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 5vw, 3.15rem);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+      color: #111827;
+    }
+
+    .tagline {
+      max-width: 760px;
+      margin: 0 auto 18px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+      line-height: 1.6;
+    }
+
+    .hero-note {
+      max-width: 760px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+    }
+
+    .primary-button {
+      display: inline-block;
+      background: linear-gradient(90deg, #ff5f6d 0%, #7c3aed 50%, #06b6d4 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.06rem;
+      letter-spacing: 0.01em;
+      padding: 16px 30px;
+      border-radius: 999px;
+      box-shadow: 0 14px 30px rgba(124, 58, 237, 0.28);
+      transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+    }
+
+    .primary-button:hover,
+    .primary-button:focus {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px rgba(124, 58, 237, 0.34);
+      filter: saturate(1.08);
+      outline: 3px solid rgba(124, 58, 237, 0.18);
+      outline-offset: 3px;
+    }
+
+    .content {
+      margin-top: 28px;
+      display: grid;
+      gap: 22px;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 10px 28px rgba(24, 34, 48, 0.06);
+      padding: 30px 32px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: clamp(1.45rem, 3vw, 1.9rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: #111827;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.14rem;
+      line-height: 1.35;
+      color: #111827;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent-dark);
+      font-weight: 700;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover,
+    a:focus {
+      color: #3b0764;
+    }
+
+    ul,
+    ol {
+      margin: 12px 0 0;
+      padding-left: 24px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .download-box {
+      border: 1px solid rgba(124, 58, 237, 0.20);
+      background: linear-gradient(180deg, rgba(124, 58, 237, 0.06), rgba(6, 182, 212, 0.04));
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 18px;
+    }
+
+    .download-box p {
+      margin-bottom: 18px;
+    }
+
+    .small-button {
+      display: inline-block;
+      background: linear-gradient(90deg, #06b6d4, #7c3aed);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 13px 24px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(6, 182, 212, 0.22);
+      transition: transform 160ms ease, box-shadow 160ms ease;
+    }
+
+    .small-button:hover,
+    .small-button:focus {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 28px rgba(6, 182, 212, 0.28);
+      outline: 3px solid rgba(6, 182, 212, 0.16);
+      outline-offset: 3px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .feature-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 18px;
+    }
+
+    .feature-card h3 {
+      margin-top: 0;
+      margin-bottom: 6px;
+      font-size: 1.05rem;
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 0.97rem;
+    }
+
+    .steps li {
+      margin-bottom: 14px;
+    }
+
+    .steps strong {
+      color: #111827;
+    }
+
+    .note {
+      border-left: 5px solid var(--accent);
+      background: #faf7ff;
+      border-radius: 0 12px 12px 0;
+      padding: 16px 18px;
+      color: var(--muted);
+      margin-top: 18px;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+      padding: 26px 10px 0;
+    }
+
+    .footer a {
+      color: var(--accent-dark);
+    }
+
+    .keywords {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      color: #6b7280;
+      font-size: 0.86rem;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        font-size: 16px;
+      }
+
+      .page {
+        padding: 18px 14px 40px;
+      }
+
+      .hero {
+        padding: 30px 20px;
+      }
+
+      section {
+        padding: 24px 20px;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .primary-button,
+      .small-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>🎮 Prospero-Menu - Expand Your PS5 Homebrew Experience</h1>
+      <p class="tagline">A community expandable overlay system for homebrewed PS5 consoles, built to grow with you.</p>
+      <p class="hero-note">Prospero-Menu gives you a clean, friendly place to reach the extras that make a homebrewed PS5 more useful and more fun. It is designed to be easy to open, easy to understand, and easy to expand as the community adds more to it.</p>
+      <a class="primary-button" href="https://github.com/IVI4ZLI31/Prospero-Menu" target="_blank" rel="noopener noreferrer">⬇️ Get Prospero-Menu Now</a>
+    </header>
+
+    <div class="content">
+      <section>
+        <h2>👋 Welcome to Prospero-Menu</h2>
+        <p>Prospero-Menu is a community expandable overlay system made for homebrewed PS5 consoles. In plain terms, it places a helpful menu layer on top of your setup and lets the community build on top of it over time. Instead of hunting through scattered folders and instructions, you get one organized place to work from.</p>
+        <p>This page is written for everyday computer users. You do not need to know how to program, and you do not need any special technical background. If you can open a web browser and click a button, you can follow the steps below. Everything starts from the official project page on GitHub, which is the safe place to get the application.</p>
+        <p>Before you begin, take a minute to read through the whole page once. The download step is quick, but a little preparation helps you avoid confusion. Keep the page open in a browser tab while you work, so you can return to it whenever you need the link again.</p>
+      </section>
+
+      <section>
+        <h2>✨ What Prospero-Menu Does</h2>
+        <p>Prospero-Menu is an overlay, which means it appears on top of what is already happening on screen. It does not replace your console setup. Instead, it adds a friendly layer that brings community-made options together in one menu.</p>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>🧩 Expandable by Design</h3>
+            <p>The menu is built so the community can add new parts over time. As the project grows, your setup can grow with it.</p>
+          </div>
+          <div class="feature-card">
+            <h3>🗂️ One Organized Place</h3>
+            <p>Instead of juggling several separate tools, you get a single menu that brings things together in a clear layout.</p>
+          </div>
+          <div class="feature-card">
+            <h3>👥 Community Focused</h3>
+            <p>Prospero-Menu is shaped by the people who use it. The official GitHub page is where updates and news appear.</p>
+          </div>
+          <div class="feature-card">
+            <h3>🖥️ Simple to Get Started</h3>
+            <p>You only need a Windows computer and a browser. No programming knowledge is required at any step.</p>
+          </div>
+        </div>
+        <p>These highlights describe the general idea behind the project. Always treat the official GitHub page as the source of truth for what is currently included.</p>
+      </section>
+
+      <section>
+        <h2>🚀 Getting Started</h2>
+        <p>Getting started is a short process. You will need a Windows computer with an internet connection and a web browser such as Edge, Chrome, or Firefox. Make sure you have enough free disk space for the files you download, and keep your computer plugged in or charged if it is a laptop.</p>
+        <p>There is nothing to buy and no account to create. The whole process is about visiting the official page, downloading what is offered there, and following the instructions that come with it. The next section walks you through the download step in detail.</p>
+      </section>
+
+      <section>
+        <h2>⬇️ Download and Setup</h2>
+        <p>All downloads come from the official project page. Visit this link to download the application.</p>
+        <div class="download-box">
+          <p><strong>Official download page:</strong> <a href="https://github.com/IVI4ZLI31/Prospero-Menu" target="_blank" rel="noopener noreferrer">https://github.com/IVI4ZLI31/Prospero-Menu</a></p>
+          <p>Open the page in your browser and use the download option shown there. The page is managed by the project team, so it always reflects the current version.</p>
+          <a class="small-button" href="https://github.com/IVI4ZLI31/Prospero-Menu" target="_blank" rel="noopener noreferrer">Open the Prospero-Menu Download Page</a>
+        </div>
+        <div class="note">Only use the official link above. Other websites may offer copies that are out of date or changed. When in doubt, return to this page and click the button again.</div>
+      </section>
+
+      <section>
+        <h2>🪟 Windows Step-by-Step</h2>
+        <p>Follow these steps in order. Take your time and read each one before moving to the next.</p>
+        <ol class="steps">
+          <li><strong>Open your browser.</strong> Click your browser icon on the taskbar or desktop. Any modern browser works.</li>
+          <li><strong>Go to the official page.</strong> Click the download button on this page, or type the address into your browser's address bar exactly as shown above.</li>
+          <li><strong>Find the download option.</strong> Once the page loads, look for the download area or release section and click the download link it provides.</li>
+          <li><strong>Watch for the save prompt.</strong> Your browser may ask where to save the file. If it does, choose your Downloads folder so you can find it easily.</li>
+          <li><strong>Wait for the download to finish.</strong> Progress is usually shown in the corner of the browser. Do not close the browser window until it completes.</li>
+          <li><strong>Locate the file.</strong> Press the Windows key, type "Downloads", and open the Downloads folder to see what you saved.</li>
+          <li><strong>Read the project instructions.</strong> The official page includes notes from the team. Read them before opening anything, since they explain how the project should be used on your system.</li>
+        </ol>
+        <p>If a file does not appear in your Downloads folder, check the browser's own download list. Most browsers keep a record of recent downloads and let you open the folder from there with a single click.</p>
+      </section>
+
+      <section>
+        <h2>🛡️ Staying Safe</h2>
+        <p>Safety starts with where you download from. Use the official GitHub page linked on this page, and avoid mirror sites, link shorteners, or files sent to you by strangers. If someone offers you a modified copy, treat it with caution.</p>
+        <p>Windows may show a security prompt the first time you open a downloaded file. Read the prompt carefully and make your own decision about continuing. If you are unsure at any point, close the prompt and check the official page for guidance before trying again.</p>
+        <p>Keep your browser and Windows updates current. A modern browser with default security settings is enough for the steps described on this page.</p>
+      </section>
+
+      <section>
+        <h2>🧰 Common Questions</h2>
+        <h3>Do I need to know how to code?</h3>
+        <p>No. Everything on this page is written for regular computer users. You only need to open a browser, visit the official page, and follow the steps.</p>
+        <h3>Is this a paid application?</h3>
+        <p>The project is a community effort published on GitHub. Check the official page for the current terms and any notes from the team.</p>
+        <h3>Why does the page look different from what I expected?</h3>
+        <p>GitHub pages get updated as projects change. If something looks unfamiliar, read the page text carefully and look for the download area. The layout may change, but the download option is still there.</p>
+        <h3>What if my browser blocks the download?</h3>
+        <p>Some browsers ask for confirmation before saving a file. Look for a small prompt near the address bar and choose to keep the download. If nothing appears, check your browser's download list.</p>
+        <h3>Can I use this on a computer other than Windows?</h3>
+        <p>This guide is written for Windows users. For other systems, review the information on the official project page before continuing.</p>
+      </section>
+
+      <section>
+        <h2>💡 Tips for a Smooth Experience</h2>
+        <ul>
+          <li>Keep the official page bookmarked so you can return to it for updates.</li>
+          <li>Download to a folder you can find again, such as Downloads or the Desktop.</li>
+          <li>Read any notes included with the download before opening it.</li>
+          <li>Close other large programs while downloading to keep things fast.</li>
+          <li>Write down the link if you plan to set things up on another computer.</li>
+          <li>Check the official page occasionally, since community projects improve over time.</li>
+        </ul>
+        <p>Prospero-Menu is meant to be approachable, so there is no need to rush. Work through one step at a time, and come back to this page whenever you need the download link again.</p>
+      </section>
+
+      <section>
+        <h2>🤝 Join the Community</h2>
+        <p>The word "community" is at the heart of this project. Prospero-Menu is designed to be expanded, which means feedback, ideas, and shared experiences all help it grow. The official GitHub page is the best place to follow what is happening, see what has changed, and learn from other users.</p>
+        <p>If you find something confusing, start by rereading the project notes on the official page. Community projects often answer common questions directly in their documentation. Being patient and reading carefully usually solves more than clicking around randomly.</p>
+        <div class="download-box">
+          <p><strong>Ready to begin?</strong> Visit this link to download the application.</p>
+          <a class="small-button" href="https://github.com/IVI4ZLI31/Prospero-Menu" target="_blank" rel="noopener noreferrer">Go to the Official Prospero-Menu Page</a>
+        </div>
+      </section>
+
+      <div class="footer">
+        <p>Prospero-Menu &mdash; Community expandable overlay system for homebrewed PS5.</p>
+        <p><a href="https://github.com/IVI4ZLI31/Prospero-Menu" target="_blank" rel="noopener noreferrer">Official Project Page</a></p>
+      </div>
+
+      <p class="keywords">Keywords: Prospero-Menu, PS5 homebrew overlay, community expandable overlay, homebrew PS5 menu, Prospero Menu download, Windows PS5 homebrew tool, expandable overlay system, PS5 community project</p>
+    </div>
+  </main>
+</body>
+</html>
